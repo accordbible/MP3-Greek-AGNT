@@ -1,10 +1,10 @@
-# MP3-Greek-OGNT
+# MP3-Greek-AGNT
 
-Verse-by-verse Bible audio dataset in MP3 format with Greek narration for the **Open Greek New Testament (OGNT)** — word-level and lexeme-level audio.
+Verse-by-verse Bible audio dataset in MP3 format with Greek narration for the **Open Greek New Testament (AGNT)** — word-level and lexeme-level audio.
 
 ## Dataset Overview
 
-- **Text:** Open Greek New Testament (OGNT; books 40–66 of the accordbible numbering)
+- **Text:** Open Greek New Testament (AGNT; books 40–66 of the accordbible numbering)
 - **Language / Voice:** Greek (`el-GR-NestorasNeural`)
 - **Coverage:** 27 books, 260 chapters, 7,941 verses
 - **Audio:** 276,026 MP3 files: 138,013 word audio files plus 138,013 lexeme audio files (`lex_` prefixed), one per word position — every word of the Greek NT in running order, with the lexeme (dictionary headword) form alongside it
@@ -15,15 +15,15 @@ Verse-by-verse Bible audio dataset in MP3 format with Greek narration for the **
 Extracting all `.zip` archives into a single directory produces one folder per chapter, one word MP3 per word position, and one lexeme MP3 per word position:
 
 ```text
-<book>_<chapter>/OGNT_<book>_<chapter>_<verse>_<word_id>.mp3
-<book>_<chapter>/lex_OGNT_<book>_<chapter>_<verse>_<word_id>.mp3
+<book>_<chapter>/AGNT_<book>_<chapter>_<verse>_<word_id>.mp3
+<book>_<chapter>/lex_AGNT_<book>_<chapter>_<verse>_<word_id>.mp3
 ```
 
 For example, the first words of Matthew 1 are stored at:
 
 ```text
-1_1/OGNT_40_1_1_1.mp3
-1_1/lex_OGNT_40_1_1_1.mp3
+1_1/AGNT_40_1_1_1.mp3
+1_1/lex_AGNT_40_1_1_1.mp3
 ```
 
 Zip filenames pair the LXX/NT-style book numbers with the book name, followed by the chapter range when a book is split, e.g. `42_Luke_1-4.zip`, `51_Colossians.zip`.
@@ -39,4 +39,4 @@ This audio dataset was synthetically generated using AI text-to-speech rather th
 
 ## License
 
-<a href="https://github.com/accordbible/MP3-Greek-OGNT">MP3-Greek-OGNT</a> © 2026 by <a href="https://github.com/accordbible">AccordBible</a> is licensed under <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International</a><img src="https://mirrors.creativecommons.org/presskit/icons/cc.svg" alt="" style="max-width: 1em;max-height:1em;margin-left: .2em;"><img src="https://mirrors.creativecommons.org/presskit/icons/by.svg" alt="" style="max-width: 1em;max-height:1em;margin-left: .2em;"><img src="https://mirrors.creativecommons.org/presskit/icons/nc.svg" alt="" style="max-width: 1em;max-height:1em;margin-left: .2em;"><img src="https://mirrors.creativecommons.org/presskit/icons/sa.svg" alt="" style="max-width: 1em;max-height:1em;margin-left: .2em;">
+<a href="https://github.com/accordbible/MP3-Greek-AGNT">MP3-Greek-AGNT</a> © 2026 by <a href="https://github.com/accordbible">AccordBible</a> is licensed under <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International</a><img src="https://mirrors.creativecommons.org/presskit/icons/cc.svg" alt="" style="max-width: 1em;max-height:1em;margin-left: .2em;"><img src="https://mirrors.creativecommons.org/presskit/icons/by.svg" alt="" style="max-width: 1em;max-height:1em;margin-left: .2em;"><img src="https://mirrors.creativecommons.org/presskit/icons/nc.svg" alt="" style="max-width: 1em;max-height:1em;margin-left: .2em;"><img src="https://mirrors.creativecommons.org/presskit/icons/sa.svg" alt="" style="max-width: 1em;max-height:1em;margin-left: .2em;">
